@@ -50,7 +50,7 @@ python src/build.py
 
 ## 📐 复杂度与理论研究
 
-游戏本体与复杂度研究独立维护。[bobbies-carrots-complexity](https://github.com/4454aa/bobbies-carrots-complexity) 为计划中的复杂度仓库，目前尚未发布。
+游戏本体与复杂度研究独立维护：[bobbies-carrots-complexity](https://github.com/4454aa/bobbies-carrots-complexity)。其中包括阶乘级最短解构造、证明册、交互演示及 Lean 形式化。按棋盘面积 $A$ 计，该构造的最短通关步数为 $A^{\Theta(A)}$。
 
 ## 素材
 
