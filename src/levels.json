@@ -1,0 +1,451 @@
+[
+  {
+    "name": "初次同行",
+    "chapter": "一 · 基本规则",
+    "movement": "sync",
+    "goal": "cover",
+    "map": [
+      "@@  ",
+      " . o",
+      "   o"
+    ],
+    "solution": "RDRDR",
+    "description": "利用草地挡住兔子，改变队形。"
+  },
+  {
+    "name": "危险尾随",
+    "chapter": "一 · 基本规则",
+    "movement": "sync",
+    "goal": "cover",
+    "map": [
+      "@@x oo",
+      "@   .."
+    ],
+    "solution": "RRRUR",
+    "description": "离开地刺后会激活；小心尾随。"
+  },
+  {
+    "name": "彩蛋分工",
+    "chapter": "一 · 基本规则",
+    "movement": "serial",
+    "goal": "cover",
+    "map": [
+      "@ . e",
+      "o.-e ",
+      "     ",
+      "  o.@"
+    ],
+    "solution": "UUULRDDLD",
+    "description": "离开彩蛋格后会铺蛋并封路。"
+  },
+  {
+    "name": "红色信号",
+    "chapter": "一 · 基本规则",
+    "movement": "serial",
+    "goal": "cover",
+    "map": [
+      " .o .",
+      "@ .* ",
+      " ..* ",
+      "R-. .",
+      "⌝ o @"
+    ],
+    "solution": "DDDUDRRRUUUULL",
+    "description": "踩下红按钮，旋转全部旋转墙。"
+  },
+  {
+    "name": "逆向旅程",
+    "chapter": "一 · 基本规则",
+    "movement": "sync",
+    "goal": "cover",
+    "map": [
+      "   Y>",
+      ". *o ",
+      "....o",
+      ".@ *<",
+      " ^..@"
+    ],
+    "solution": "URRUUULRRUUDLR",
+    "description": "踩下黄按钮，改变传送带方向。"
+  },
+  {
+    "name": "锁中有路",
+    "chapter": "一 · 基本规则",
+    "movement": "sync",
+    "goal": "cover",
+    "map": [
+      "..   *",
+      ".@G  .",
+      ".  s*o",
+      "og  S ",
+      ". @. ."
+    ],
+    "solution": "ULURURRRDRDLDLLDDLLU",
+    "description": "同色钥匙由所有兔子共享。"
+  },
+  {
+    "name": "弯管接力",
+    "chapter": "二 · 精巧机关",
+    "movement": "serial",
+    "goal": "cover",
+    "map": [
+      ".   .",
+      ".@ ⌝o",
+      ".@.e ",
+      "*@.xo"
+    ],
+    "solution": "URRDDUDLR"
+  },
+  {
+    "name": "旋转门接力",
+    "chapter": "二 · 精巧机关",
+    "movement": "sync",
+    "goal": "cover",
+    "map": [
+      "oo  .",
+      "@    ",
+      ".@  -",
+      ".*..e"
+    ],
+    "solution": "DURRRLURDDRLUULULL"
+  },
+  {
+    "name": "三兔协奏",
+    "chapter": "二 · 精巧机关",
+    "movement": "sync",
+    "goal": "cover",
+    "map": [
+      ".....o.",
+      ".....  ",
+      ".... - ",
+      "...@o  ",
+      "| *  @ ",
+      "  * o@ "
+    ],
+    "solution": "URUULDDLLDLLUDURRRRRRLL"
+  },
+  {
+    "name": "时序的分界",
+    "chapter": "二 · 精巧机关",
+    "movement": "sync",
+    "goal": "cover",
+    "map": [
+      "....",
+      "*.o@",
+      "-| e",
+      "o@  "
+    ],
+    "solution": "UDLLLRUDRRDLUDLULURDDRLU"
+  },
+  {
+    "name": "门阵自救",
+    "chapter": "二 · 精巧机关",
+    "movement": "sync",
+    "goal": "cover",
+    "map": [
+      ".o*e. ",
+      "|-e.e.",
+      "x.x.| ",
+      ".eee  ",
+      "x*e-@x",
+      " @ o.."
+    ],
+    "solution": "LRRRULURURDLDLDLLURUUURLLD"
+  },
+  {
+    "name": "纵横反转",
+    "chapter": "二 · 精巧机关",
+    "movement": "serial",
+    "goal": "cover",
+    "map": [
+      ".|e.xx",
+      "  -x..",
+      " .*ee*",
+      "|@x@e ",
+      "o  ..-",
+      "e. eoe"
+    ],
+    "solution": "DRRDULLLUUURRRUULLDDDLLDRDDRDRRURL"
+  },
+  {
+    "name": "三兔交替",
+    "chapter": "二 · 精巧机关",
+    "movement": "serial",
+    "goal": "cover",
+    "map": [
+      "xe.e||-",
+      "oxe ee ",
+      "..|- e@",
+      "oox . .",
+      ".-@.e  ",
+      "x@| e.*"
+    ],
+    "solution": "DURRDULLRDULDRRDULDRDULLDULLLDULRULRULUUDLLULD"
+  },
+  {
+    "name": "生存抉择",
+    "chapter": "三 · 跨区与牺牲",
+    "movement": "sync",
+    "goal": "cover",
+    "map": [
+      "* x*.",
+      ".x @x",
+      ".@o .",
+      ".@ o."
+    ],
+    "solution": "DRUURRLLRDDR"
+  },
+  {
+    "name": "舍身回门",
+    "chapter": "三 · 跨区与牺牲",
+    "movement": "sync",
+    "goal": "cover",
+    "map": [
+      ".-*.@.",
+      "o  .x.",
+      "-e| .x",
+      "@e .e|",
+      "@xoR|*",
+      "x -ee."
+    ],
+    "solution": "RRUDRLDRURRULLLUUUUDDLDUL"
+  },
+  {
+    "name": "双影余晖",
+    "chapter": "三 · 跨区与牺牲",
+    "movement": "sync",
+    "goal": "cover",
+    "map": [
+      "|eeo @ ",
+      " x-x@xo",
+      ".R. .ee",
+      "e.x@. .",
+      "x@.- |-",
+      " e.**e|"
+    ],
+    "solution": "DLUULLRDDDDURURLRDRUUURLLLU"
+  },
+  {
+    "name": "四兔断流",
+    "chapter": "三 · 跨区与牺牲",
+    "movement": "sync",
+    "goal": "cover",
+    "map": [
+      "R| oe@-",
+      ".x .xxo",
+      "ee...v-",
+      "^e-@|-*",
+      "@@.-Y| ",
+      "e.>- oe"
+    ],
+    "solution": "RDLURLUULDULLLRRLDRDURUDRRDLUUURRRDLLURDDR"
+  },
+  {
+    "name": "双钥绝渡",
+    "chapter": "三 · 跨区与牺牲",
+    "movement": "serial",
+    "goal": "cover",
+    "map": [
+      "|C>coy@Y",
+      " xs..@*o",
+      ".R.cv.ee",
+      "e.. @.-x",
+      "x@..-S|.",
+      ". ..e  .",
+      ".e|.xCe|"
+    ],
+    "solution": "RRDUDDULLLURRLDLLULLRDLDRDDLRURLDDRUUUULLUR"
+  },
+  {
+    "name": "弃子渡苑",
+    "chapter": "三 · 跨区与牺牲",
+    "movement": "sync",
+    "goal": "cover",
+    "map": [
+      "........................",
+      " . x ....   ⌞e eG  e*e .",
+      "@ -|  e  gx ex....⌟ee ⌜o",
+      "x@e.e....  |.s.... |e. .",
+      ".@x*  e   e| e.... . x o",
+      ".........x.e.* e  x.*e .",
+      "........................"
+    ],
+    "solution": "DULRDDLDRUURRUDRRRRRUURRDDLDRRUUURDRLURRRRRDUUDUURRDDDRURUUDUDDUDR"
+  },
+  {
+    "name": "隔苑双钥",
+    "chapter": "三 · 跨区与牺牲",
+    "movement": "sync",
+    "goal": "cover",
+    "map": [
+      ".........................",
+      "@⌝ .. ....   ⌟e eG  e*e .",
+      ".-R  e eS gx ex....⌝ee ⌞o",
+      ". .|xx....  -. .... -e. .",
+      ".  e.  e|  e- e.... . x o",
+      "@*ee  ....x.e.* e| x.*e .",
+      ".........................",
+      ".........................",
+      ".........................",
+      "........⌟e  ..   ........",
+      ".........e*@G*e* ........",
+      "......... se. e*o........",
+      ".........⌟e*.ee e........",
+      ".........x.e.ee..........",
+      ".........xx⌜.⌞  |........",
+      "........x.  . x. ........",
+      "........................."
+    ],
+    "solution": "RULRRUULULDRDDDRRRDRURRRRRUURRDDLDRRUUURDRLURRRRRDUUDUURRDDDRURUUDUDDUDR"
+  },
+  {
+    "name": "三兔双令",
+    "chapter": "四 · 综合挑战",
+    "movement": "serial",
+    "goal": "cover",
+    "map": [
+      "..oYe..",
+      "..-|e..",
+      "...oo-e",
+      "..yy.><",
+      ".@y|.^|",
+      ".^..@@^",
+      "*R.<ve."
+    ],
+    "solution": "DLRURDLUUURRURRLDRLRUUDRLDLRLURULLLDLDRRRULRLULUDLLDRURURDUL"
+  },
+  {
+    "name": "逆流封阵",
+    "chapter": "四 · 综合挑战",
+    "movement": "sync",
+    "goal": "cover",
+    "map": [
+      "e*xeev*",
+      ".e..e .",
+      ".e..ee.",
+      ".|...ee",
+      ".x....e",
+      ".y....Y",
+      "xe.e..v",
+      " -e@.*e",
+      "o|o|x-@",
+      ".e|--^ "
+    ],
+    "solution": "DUDULRDLULRUUUULDUDLUDRURLLLLLLRDDDDDDDDURLUDDRRDUDLLRRRRRULDLLL"
+  },
+  {
+    "name": "双向号令",
+    "chapter": "四 · 综合挑战",
+    "movement": "sync",
+    "goal": "cover",
+    "map": [
+      ".............................",
+      ".........e s .. *e- .........",
+      ". |x * e   x G|  e   e  e*e .",
+      "@xx . ...    ..   Yc...⌝ee ⌞o",
+      ".  |. ................. -e. .",
+      "@⌞ee  ...x  .   ..  ... . x o",
+      ".e e*e e    Sg  C<   e x.*e .",
+      ".........R  .  ...⌝ .........",
+      "............................."
+    ],
+    "solution": "RDDRLDRLRURURURDRLDRRRRRDUURRDRRRRRURRDDRRRRRDURRRRDUUDUURRDDDRURUUDUDDUDR"
+  },
+  {
+    "name": "三苑交钥",
+    "chapter": "四 · 综合挑战",
+    "movement": "serial",
+    "goal": "cover",
+    "map": [
+      ".............................",
+      "......... e⌟ G     c.........",
+      ". e..  e    x.       e  * *e.",
+      "@*e  |...    . .x   ...e  . o",
+      ".  .| ................. e.|x.",
+      "@⌞xeex...-  S   .e  ... x⌟. o",
+      ".*  ex e    . g .    e ⌜ eee.",
+      "......... * .   C  e.........",
+      ".............................",
+      ".............................",
+      ".............................",
+      ".........     .    e.........",
+      ".........   x*. .  o.........",
+      "......... x⌝e C .*  .........",
+      ".........@ee *.e.e...........",
+      ".........xe  e.eee x.........",
+      ".........x*⌝se..** ⌞.........",
+      "......... ee⌟|. .⌞ ..........",
+      "............................."
+    ],
+    "solution": "RURDDLDRLDRRDURRUURURLRRRRURLRDRUURDRDRUURDDRRRRRRRUUDDRRURRRRDDDRDLRLRUURUURRRUDR"
+  },
+  {
+    "name": "回流接力",
+    "movement": "sync",
+    "goal": "cover",
+    "map": [
+      ".............o x.....e",
+      "............e-|eyx-ee*",
+      "@.e |  e....-oe......x",
+      " ex* .e S< e-- e.....e",
+      "............|x.....eee",
+      "@.e |  e....>|*...ee <",
+      " ex* .e  < e  e< ee..*",
+      "......................",
+      "..............@sYe >eo"
+    ],
+    "description": "主路与侧道共用传送带开关。留意第一次反向之后，哪条路线还没有接通。",
+    "solution": "DRRURDRUDLURRRDURDRRRRRUDLURRDRLRRURURDRDUUUUUUDLLLLLLLLRDURLLDDLLRUUDDDDDRUUULU",
+    "chapter": "四 · 综合挑战"
+  },
+  {
+    "name": "万门花阵",
+    "chapter": "五 · 综合终章",
+    "movement": "serial",
+    "goal": "cover",
+    "map": [
+      "x|@e...e.....",
+      ".@|-oe| e....",
+      ".e.e..   e**e",
+      ". .e......| e",
+      ".x -......e..",
+      "xo -...e x e.",
+      "ee.  |-e--x..",
+      "....  ..e. ..",
+      "....e...ee .."
+    ],
+    "solution": "UDULLUDRRDULLRDDDRRLDRLDDURDRUDLDRUULUUDRLDDRRRRRRRDDLLRUUUDLRRRRLRUUUDRDRUDLLLLUDRLLUDRUURDLDLRL"
+  },
+  {
+    "name": "最后一令",
+    "movement": "serial",
+    "goal": "cover",
+    "map": [
+      ".@@.............o..",
+      ".--.............e..",
+      ".GG...........X.^..",
+      ".ee...........e. ..",
+      "x- e...e......x. ey",
+      ". -|oe- e.....R...g",
+      ".e.e..   e**e.e...v",
+      ". .e......- e.e... ",
+      ".x |......e...s...Y",
+      "xo |...e x e..@...S",
+      "ee.  -|e||x..... e ",
+      "....  ..e. ..... ..",
+      "....e...ee .....-..",
+      "................ ..",
+      "................ ..",
+      "................@.."
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "solution": "UUUUUURRUUUUDDDDDULLUDRRDULLRDDDRRLDRLDDURDRUDLDRUULUUDRLDDRRRRRRRDDLLRUUUDLRRRRLRUUUDRDRUDLLLLUDRLLUDRUURDLDLRL",
+    "description": "红灯改变门向，银钥匙与金钥匙由全队共享。两个传送带需要先后通行。",
+    "chapter": "五 · 综合终章"
+  }
+]
